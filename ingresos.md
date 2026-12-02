@@ -41,3 +41,7 @@
 - 2026-11-23 · AR117 · Argollas Peq. Tipo Cubana · x6 4000 / x3 8000 / det 10000
 - 2026-11-23 · AR118 · Argollas Med. con Circones Rosados · x6 4500 / x3 6500 / det 10500
 - 2026-12-01 · PU050 · Pulsera Perlas con Corazón y Medalla · x6 7500 / x3 8500 / det 14500
+- 2026-12-02 · CO220 · Cadena Tejido Chino 45 Cm con Cruz de Circones Lux · x6 8500 / x3 13000 / det 18000
+- 2026-12-02 · CO221 · Cadena Turbillon con Dije de Cruz en Medalla · x6 8500 / x3 13000 / det 18000
+- 2026-12-02 · CO222 · Cadena Tejido Chino 50cm con Dije de Ojo Turco Bby+ Cuerno Dorado · x6 8500 / x3 13000 / det 18000
+- 2026-12-02 · CO223 · Cadena Tejido Chino 50cm + Rostro Cristo Peq. · x6 7500 / x3 12000 / det 17000
