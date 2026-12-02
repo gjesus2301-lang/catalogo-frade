@@ -47,3 +47,8 @@
 - 2026-12-02 · CO223 · Cadena Tejido Chino 50cm + Rostro Cristo Peq. · x6 7500 / x3 12000 / det 17000
 - 2026-12-02 · CO108 y CO109 eliminados de Relbase por Jesús; ocultos y fotos movidas a img/_DEPURADO
 - 2026-12-02 · CO224 · Cadena Tejido Chino 45 Cm con Cruz de Circones · x6 8500 / x3 13000 / det 18000
+- 2026-12-02 · CO057 · Collar Langosta Roja · x6 8500 / x3 12000 / det 16000 · DEPURADO (producto descontinuado, Jesús)
+- 2026-12-02 · CO058 · Collar Corazón Rojo con Corona · x6 5500 / x3 7500 / det 12000 · DEPURADO (producto descontinuado, Jesús)
+- 2026-12-02 · CO059 · Collar Corazón Rojo con Lazo · x6 5500 / x3 7500 / det 12000 · DEPURADO (producto descontinuado, Jesús)
+- 2026-12-02 · CO060 · Collar Corazón Rojo con Alas · x6 5500 / x3 8500 / det 15000 · DEPURADO (producto descontinuado, Jesús)
+- 2026-12-02 · CO061 · Collar Corazón Rojo Pavé · x6 5500 / x3 7500 / det 12000 · DEPURADO (producto descontinuado, Jesús)
