@@ -54,3 +54,8 @@
 - 2026-12-02 · CO061 · Collar Corazón Rojo Pavé · x6 5500 / x3 7500 / det 12000 · DEPURADO (producto descontinuado, Jesús)
 - 2026-12-03 · CO225 · Cadena Tejido Chino con Ojo Turco Bby + Rosca Turca Azul Turq. · x6 8500 / x3 13000 / det 18000
 - 2026-12-03 · CO226 · Cadena Tejido Chino con Ojo Turco Bby + Rosca Turca Rojo Turq. · x6 8500 / x3 13000 / det 18000
+
+## 2026-12-03 — Revisión de cargas (total Relbase > 0 y subió vs 12-01)
+- Nuevo ingreso (etiqueta 7 días): CO047, CO111, CO113, CO124, CO133, CO174, CO999 (revisar: "Collar Chamina" placeholder), PU131, AR054, AR114
+- Visibilidad: CO124, CO174, CO114... (ver diff); ocultos por stock ≤0: AR071, AR072, AR096, PU127
+- Pendientes sin fila en catálogo (con stock en Relbase): AR079 (63), PU129 (59), CO217 (50), CO218 (50), CO219 (59). Falta ficha y foto en BANCO DE FOTOS.
