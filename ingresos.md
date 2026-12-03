@@ -52,3 +52,5 @@
 - 2026-12-02 · CO059 · Collar Corazón Rojo con Lazo · x6 5500 / x3 7500 / det 12000 · DEPURADO (producto descontinuado, Jesús)
 - 2026-12-02 · CO060 · Collar Corazón Rojo con Alas · x6 5500 / x3 8500 / det 15000 · DEPURADO (producto descontinuado, Jesús)
 - 2026-12-02 · CO061 · Collar Corazón Rojo Pavé · x6 5500 / x3 7500 / det 12000 · DEPURADO (producto descontinuado, Jesús)
+- 2026-12-03 · CO225 · Cadena Tejido Chino con Ojo Turco Bby + Rosca Turca Azul Turq. · x6 8500 / x3 13000 / det 18000
+- 2026-12-03 · CO226 · Cadena Tejido Chino con Ojo Turco Bby + Rosca Turca Rojo Turq. · x6 8500 / x3 13000 / det 18000
