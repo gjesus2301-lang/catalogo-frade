@@ -57,5 +57,6 @@
 
 ## 2026-12-03 — Revisión de cargas (total Relbase > 0 y subió vs 12-01)
 - Nuevo ingreso (etiqueta 7 días): CO047, CO111, CO113, CO124, CO133, CO174, CO999 (revisar: "Collar Chamina" placeholder), PU131, AR054, AR114
-- Visibilidad: CO124, CO174, CO114... (ver diff); ocultos por stock ≤0: AR071, AR072, AR096, PU127
-- Pendientes sin fila en catálogo (con stock en Relbase): AR079 (63), PU129 (59), CO217 (50), CO218 (50), CO219 (59). Falta ficha y foto en BANCO DE FOTOS.
+- Reaparecen por stock positivo: AR114, CO124, CO174, CO999. Ocultos por stock ≤0: AR071, AR072, AR096, PU127
+- Agregados a catálogo (fila nueva, foto de BANCO DE FOTOS, Nuevo ingreso): CO217 (50), CO218 (50), CO219 (59), PU129 (59), AR079 (63, nombre genérico 'Aros' por revisar).
+- Precios: X6=precio venta con IVA; X3 y DETALLE de la descripción Relbase. Costos no publicados.
