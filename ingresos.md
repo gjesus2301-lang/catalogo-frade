@@ -60,3 +60,6 @@
 - Reaparecen por stock positivo: AR114, CO124, CO174, CO999. Ocultos por stock ≤0: AR071, AR072, AR096, PU127
 - Agregados a catálogo (fila nueva, foto de BANCO DE FOTOS, Nuevo ingreso): CO217 (50), CO218 (50), CO219 (59), PU129 (59), AR079 (63, nombre genérico 'Aros' por revisar).
 - Precios: X6=precio venta con IVA; X3 y DETALLE de la descripción Relbase. Costos no publicados.
+
+## 2026-12-04 — CO227 nuevo producto
+- CO227 "Cadena Tejido Chino 50 cm con Cuerno Rojo y Saco de Dinero": stock 10 (tienda). Precio venta con IVA 8500, X3 13000, DETALLE 18000 (fuente: Relbase). Foto: INS227.PNG del escritorio (nombre con prefijo INS; verificado visualmente como CO227). Nuevo ingreso 2026-12-04.
