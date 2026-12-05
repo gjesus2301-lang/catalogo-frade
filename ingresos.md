@@ -63,3 +63,6 @@
 
 ## 2026-12-04 — CO227 nuevo producto
 - CO227 "Cadena Tejido Chino 50 cm con Cuerno Rojo y Saco de Dinero": stock 10 (tienda). Precio venta con IVA 8500, X3 13000, DETALLE 18000 (fuente: Relbase). Foto: INS227.PNG del escritorio (nombre con prefijo INS; verificado visualmente como CO227). Nuevo ingreso 2026-12-04.
+
+## 2026-12-05 — CO228 nuevo producto
+- CO228 "Cadena Grumet 45 cm con Medalla Virgen": stock 100 (tienda). Precio venta con IVA 6500, X3 12500, DETALLE 16000 (Relbase). Foto: co228.png del escritorio, verificada visualmente. Nuevo ingreso 2026-12-05.
