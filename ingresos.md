@@ -70,3 +70,6 @@
 ## 2026-12-07 — CO228 precio y stock
 - Precio actualizado (Relbase): venta con IVA 7500 (antes 6500), X3 13000 (antes 12500), DETALLE 18000 (antes 16000).
 - Stock 167 (antes 100 al 2026-12-05): aumento de stock, Nuevo ingreso re-aplicado 2026-12-07.
+
+## 2026-12-07 — CO229 nuevo producto
+- CO229 "Cadena Tipo Gucci Plano 45 cm": stock 10 (tienda). Precio venta con IVA 5500, X3 8500, DETALLE 15000 (Relbase). Foto: co229.png del escritorio, verificada visualmente. Nuevo ingreso 2026-12-07.
