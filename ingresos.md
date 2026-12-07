@@ -66,3 +66,7 @@
 
 ## 2026-12-05 — CO228 nuevo producto
 - CO228 "Cadena Grumet 45 cm con Medalla Virgen": stock 100 (tienda). Precio venta con IVA 6500, X3 12500, DETALLE 16000 (Relbase). Foto: co228.png del escritorio, verificada visualmente. Nuevo ingreso 2026-12-05.
+
+## 2026-12-07 — CO228 precio y stock
+- Precio actualizado (Relbase): venta con IVA 7500 (antes 6500), X3 13000 (antes 12500), DETALLE 18000 (antes 16000).
+- Stock 167 (antes 100 al 2026-12-05): aumento de stock, Nuevo ingreso re-aplicado 2026-12-07.
