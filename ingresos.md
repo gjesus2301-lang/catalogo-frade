@@ -80,3 +80,6 @@
 - Nuevo ingreso 2026-12-08 (subieron de stock): AR071 (-13→149), AR072 (-1→103), CO137 (87→631, verificar), CO016 (3→10), CO150 (3→13), PU031 (0→7), PU042 (1→17), CO209 (160→168), CO214 (-39→15).
 - Pasan a visible: AR071, AR072, PU031, CO214.
 - Pasan a oculto (stock ≤0 o sin registro en Relbase): AR008, AR064, AR082 (ya no aparece en Relbase), AR088, CO215, CO220, CO224.
+
+## 2026-12-08 — Foto CO137
+- Foto reemplazada por CO137.png del escritorio (cadena Gucci fina, fondo blanco). Alternativa no usada: CO137_2.PNG (eslabón grueso).
