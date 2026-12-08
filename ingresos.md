@@ -83,3 +83,4 @@
 
 ## 2026-12-08 — Foto CO137
 - Foto reemplazada por CO137.png del escritorio (cadena Gucci fina, fondo blanco). Alternativa no usada: CO137_2.PNG (eslabón grueso).
+- Corrección CO137: el PNG original tiene transparencia; al convertirlo sin componer sobre blanco el fondo salió negro. Re-convertido sobre fondo blanco.
