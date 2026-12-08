@@ -84,3 +84,11 @@
 ## 2026-12-08 — Foto CO137
 - Foto reemplazada por CO137.png del escritorio (cadena Gucci fina, fondo blanco). Alternativa no usada: CO137_2.PNG (eslabón grueso).
 - Corrección CO137: el PNG original tiene transparencia; al convertirlo sin componer sobre blanco el fondo salió negro. Re-convertido sobre fondo blanco.
+
+## 2026-12-08 — Sincronización de stock (corrida 2, tarde)
+- Fuente: Relbase en vivo (stock total bodega + tienda), CO/PU/AR/AN.
+- Nuevo ingreso por aumento de stock: CO227 (5→43, re-fechado 2026-12-08), AR082 (0→9, reaparece en Relbase).
+- Pasa a oculto: CO189 (1→0).
+- Sin cambios de precio.
+- Pendiente: 35 SKU con stock positivo en Relbase sin fila en el catálogo (listado en la respuesta; requieren foto del escritorio y nombre).
+- CO230 (sin stock, sin registro de existencias) y AR112 (NULL) siguen fuera del catálogo.
