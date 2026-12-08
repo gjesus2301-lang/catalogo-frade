@@ -73,3 +73,10 @@
 
 ## 2026-12-07 — CO229 nuevo producto
 - CO229 "Cadena Tipo Gucci Plano 45 cm": stock 10 (tienda). Precio venta con IVA 5500, X3 8500, DETALLE 15000 (Relbase). Foto: co229.png del escritorio, verificada visualmente. Nuevo ingreso 2026-12-07.
+
+## 2026-12-08 — Sincronización completa (stock + precio) y fotos
+- Fotos nuevas: CO062 (nombre Relbase: Cadena Tipo Cubana Hombre 60 cm con Dije Cristo), CO150 (Collar con Dije de Perro con Forma de Globo), PU095 (Pulsera 7 Nudos).
+- Precios (venta con IVA, Relbase): CO062 5500→8500 (X3 13000, DETALLE 18000); CO150 6500→10000 (X3 16000, DETALLE 20000); PU095 12000→5000 (X3 8000, DETALLE 10000); PU042 4500→4501.
+- Nuevo ingreso 2026-12-08 (subieron de stock): AR071 (-13→149), AR072 (-1→103), CO137 (87→631, verificar), CO016 (3→10), CO150 (3→13), PU031 (0→7), PU042 (1→17), CO209 (160→168), CO214 (-39→15).
+- Pasan a visible: AR071, AR072, PU031, CO214.
+- Pasan a oculto (stock ≤0 o sin registro en Relbase): AR008, AR064, AR082 (ya no aparece en Relbase), AR088, CO215, CO220, CO224.
