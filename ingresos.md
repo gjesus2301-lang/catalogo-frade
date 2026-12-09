@@ -98,3 +98,9 @@
 - Nuevo ingreso por aumento de stock: PU011 (82→93), PU049 (42→60), PU050 (39→48), AR056 (5→65, verificar: salto de +60).
 - Sin bajas que cambien visibilidad; sin cambios de precio.
 - Pendiente: 35 SKU con stock positivo en Relbase sin fila en el catálogo (sin cambios respecto de la corrida anterior).
+
+## 2026-12-09 — Sincronización de stock (corrida 4)
+- Fuente: Relbase en vivo (stock total bodega + tienda), CO/PU/AR/AN.
+- Nuevo ingreso por aumento de stock: CO222 (18→43).
+- CO230 pasa de sin dato a 28 unidades (precio venta 12000), sin fila en el catálogo: pendiente foto y nombre.
+- Sin cambios de visibilidad ni de precio.
