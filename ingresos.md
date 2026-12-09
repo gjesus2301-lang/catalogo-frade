@@ -115,3 +115,15 @@
 - Pasa a visible: PU127 (ver arriba).
 - Sin cambios de precio.
 - Nuevos SKU en Relbase sin fila en el catálogo: CO059, CO060, CO061, CO231 (ver respuesta).
+
+## 2026-12-09 corrida 6 (sync contra Relbase)
+- Sin aumentos de stock respecto de la corrida 5.
+- Visibilidad: PU127 pasa a stock -3 y se oculta.
+- Sin cambios de precio.
+- Pendientes sin fila: CO052, CO054, CO055, CO059, CO060, CO061, CO074, CO115, CO158, CO160, CO164, CO165, CO166, CO169, CO171, CO172, CO178, CO181, CO187, CO194, CO231, PU037, PU116, PU118, PU119, PU120, PU121, PU130, AR097, AR098, AR103, AR106, AR107, AN041, AN042, AN068, AN069, AN072.
+
+## 2026-12-09 corrida 6 (sync contra Relbase)
+- Sin aumentos de stock respecto de la corrida 5.
+- Visibilidad: PU127 pasa a stock -3 y se oculta.
+- Sin cambios de precio.
+- Pendientes sin fila: CO052, CO054, CO055, CO059, CO060, CO061, CO074, CO115, CO158, CO160, CO164, CO165, CO166, CO169, CO171, CO172, CO178, CO181, CO187, CO194, CO231, PU037, PU116, PU118, PU119, PU120, PU121, PU130, AR097, AR098, AR103, AR106, AR107, AN041, AN042, AN068, AN069, AN072.
