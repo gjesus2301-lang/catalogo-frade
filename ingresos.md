@@ -104,3 +104,6 @@
 - Nuevo ingreso por aumento de stock: CO222 (18→43).
 - CO230 pasa de sin dato a 28 unidades (precio venta 12000), sin fila en el catálogo: pendiente foto y nombre.
 - Sin cambios de visibilidad ni de precio.
+
+## 2026-12-09 — CO230 nuevo producto
+- CO230 "Cadena Tipo Gucci 55 cm con Dije Cruz en Nácar y Circones": stock 28 (tienda). Precio venta con IVA 12000, X3 18000, DETALLE 24000 (Relbase). Foto: CO230.PNG del escritorio, fondo blanco verificado. Nuevo ingreso 2026-12-09.
