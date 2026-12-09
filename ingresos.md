@@ -107,3 +107,11 @@
 
 ## 2026-12-09 — CO230 nuevo producto
 - CO230 "Cadena Tipo Gucci 55 cm con Dije Cruz en Nácar y Circones": stock 28 (tienda). Precio venta con IVA 12000, X3 18000, DETALLE 24000 (Relbase). Foto: CO230.PNG del escritorio, fondo blanco verificado. Nuevo ingreso 2026-12-09.
+
+## 2026-12-09 — Sincronización de stock (corrida 5, tarde)
+- Fuente: Relbase en vivo, CO/PU/AR/AN.
+- Nuevo ingreso por aumento de stock: CO024 (13→53), CO062 (1→54), PU095 (8→196, verificar: salto de +188), PU127 (-33→4).
+- Pasa a oculto: AR082 (ya no aparece en Relbase), CO225 (1→-1).
+- Pasa a visible: PU127 (ver arriba).
+- Sin cambios de precio.
+- Nuevos SKU en Relbase sin fila en el catálogo: CO059, CO060, CO061, CO231 (ver respuesta).
