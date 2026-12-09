@@ -92,3 +92,9 @@
 - Sin cambios de precio.
 - Pendiente: 35 SKU con stock positivo en Relbase sin fila en el catálogo (listado en la respuesta; requieren foto del escritorio y nombre).
 - CO230 (sin stock, sin registro de existencias) y AR112 (NULL) siguen fuera del catálogo.
+
+## 2026-12-09 — Sincronización de stock (corrida 3)
+- Fuente: Relbase en vivo (stock total bodega + tienda), CO/PU/AR/AN.
+- Nuevo ingreso por aumento de stock: PU011 (82→93), PU049 (42→60), PU050 (39→48), AR056 (5→65, verificar: salto de +60).
+- Sin bajas que cambien visibilidad; sin cambios de precio.
+- Pendiente: 35 SKU con stock positivo en Relbase sin fila en el catálogo (sin cambios respecto de la corrida anterior).
