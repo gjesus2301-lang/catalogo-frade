@@ -133,3 +133,9 @@
 - Precio: AR030 4000 → 5500.
 - Visibilidad: AR030 y AR082 visibles; AR055 (1 → 0) y PU022 (1 → -1) ocultos.
 - Sin fila todavía (stock > 0): CO052, CO054, CO055, CO059, CO060, CO061, CO074, CO115, CO158, CO160, CO164, CO165, CO166, CO169, CO171, CO172, CO178, CO181, CO187, CO194, CO231, PU037, PU116, PU118, PU119, PU120, PU121, PU130, AR097, AR098, AR103, AR106, AR107, AN041, AN042, AN068, AN069, AN072.
+
+## 2026-12-11 corrida 8 (sync contra Relbase)
+- Nuevo ingreso (7 días): CO182 (104 → 223), CO188 (10 → 55).
+- Visibilidad: PU098 (1 → 0) oculto.
+- Pendientes: CO057 (49 u.) y CO058 (34 u.) reaparecen en Relbase con códigos nuevos; no se publican hasta tener nombre y foto.
+- Sin fila todavía (stock > 0): CO052, CO054, CO055, CO057, CO058, CO059, CO060, CO061, CO074, CO115, CO158, CO160, CO164, CO165, CO166, CO169, CO171, CO172, CO178, CO181, CO187, CO194, PU037, PU116, PU118, PU119, PU120, PU121, PU130, AR097, AR098, AR103, AR106, AR107, AN041, AN042, AN068, AN069, AN072.
