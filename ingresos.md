@@ -146,3 +146,4 @@
 - 2026-12-11 · CO061 · Cadena Tipo Sedusa 60 cm Hombre con Cruz · x6 8500 / x3 13000 / det 18000 · foto CO061.PNG
 - 2026-12-11 · AN068 · Anillo Circones Morado Ajustable · x6 5000 / x3 7000 / det 10000 · foto AN068_CATALOGO.png
 - 2026-12-11 · AN069 · Anillo Circones Verde Ajustable · x6 5000 / x3 7000 / det 10000 · foto AN069_CATALOGO.png
+- 2026-12-11 · CO073 · Cadena Tejido Chino con Mano de Fátima y Rosca Turca Azul · x6 8500 / x3 13000 / det 18000 · reposición con producto nuevo (código reutilizado; antes Collar Charms Corazones Rojos a 20000) · foto CO073.PNG
