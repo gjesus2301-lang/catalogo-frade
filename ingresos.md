@@ -139,3 +139,10 @@
 - Visibilidad: PU098 (1 → 0) oculto.
 - Pendientes: CO057 (49 u.) y CO058 (34 u.) reaparecen en Relbase con códigos nuevos; no se publican hasta tener nombre y foto.
 - Sin fila todavía (stock > 0): CO052, CO054, CO055, CO057, CO058, CO059, CO060, CO061, CO074, CO115, CO158, CO160, CO164, CO165, CO166, CO169, CO171, CO172, CO178, CO181, CO187, CO194, PU037, PU116, PU118, PU119, PU120, PU121, PU130, AR097, AR098, AR103, AR106, AR107, AN041, AN042, AN068, AN069, AN072.
+- 2026-12-11 · CO188 · (nombre sin cambio) · x6 8500 / x3 13500 / det 18500 · foto CO188_2.PNG
+- 2026-12-11 · CO058 · Cadena Tipo Grumet 45 cm con Dije Cruz Lisa · x6 6500 / x3 10000 / det 15000 · foto CO058.JPG
+- 2026-12-11 · CO059 · Cadena Tejido Chino 45 cm + Rosca Turca Verde + Dije Saco 100$ · x6 10000 / x3 16000 / det 20000 · foto CO059.PNG
+- 2026-12-11 · CO060 · Cadena Tejido Chino 45 cm + Rosca Turca Roja + Cruz + Ojo Turco BBY · x6 10000 / x3 16000 / det 20000 · foto CO060.PNG
+- 2026-12-11 · CO061 · Cadena Tipo Sedusa 60 cm Hombre con Cruz · x6 8500 / x3 13000 / det 18000 · foto CO061.PNG
+- 2026-12-11 · AN068 · Anillo Circones Morado Ajustable · x6 5000 / x3 7000 / det 10000 · foto AN068_CATALOGO.png
+- 2026-12-11 · AN069 · Anillo Circones Verde Ajustable · x6 5000 / x3 7000 / det 10000 · foto AN069_CATALOGO.png
