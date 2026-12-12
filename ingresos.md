@@ -147,3 +147,8 @@
 - 2026-12-11 · AN068 · Anillo Circones Morado Ajustable · x6 5000 / x3 7000 / det 10000 · foto AN068_CATALOGO.png
 - 2026-12-11 · AN069 · Anillo Circones Verde Ajustable · x6 5000 / x3 7000 / det 10000 · foto AN069_CATALOGO.png
 - 2026-12-11 · CO073 · Cadena Tejido Chino con Mano de Fátima y Rosca Turca Azul · x6 8500 / x3 13000 / det 18000 · reposición con producto nuevo (código reutilizado; antes Collar Charms Corazones Rojos a 20000) · foto CO073.PNG
+
+## 2026-12-12 corrida 9 (sync contra Relbase)
+- Nuevo ingreso (7 días): CO073 (3 → 30, producto actualizado), AR072 (93 → 161).
+- Visibilidad: CO221 (1 → 0) oculto.
+- Sin fila todavía (stock > 0): CO052, CO054, CO055, CO057, CO074, CO115, CO158, CO160, CO164, CO165, CO166, CO169, CO171, CO172, CO178, CO181, CO187, CO194, PU037, PU116, PU118, PU119, PU120, PU121, PU130, AR097, AR098, AR103, AR106, AR107, AN041, AN042, AN072.
