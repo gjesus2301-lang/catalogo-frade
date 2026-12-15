@@ -162,3 +162,4 @@
 - 2026-12-15 · CO165 · Collar Tipo Monaco 45cm · x6 16000 / x3 20000 / det 26000 · nuevo · foto nueva (revisada)
 - 2026-12-15 · CO172 · Collar con Dije de Cuatro Venezolano · x6 5500 / x3 12000 / det 15000 · nuevo · foto nueva (revisada)
 - 2026-12-15 · Reposiciones con NUEVO: CO013, CO024, CO025, CO047, CO105, CO111, CO154, CO165, AR054 · corrida 12
+- 2026-12-15 · PU052 · Pulsera Hilo Azul con Bolas Doradas · x6 6000 / x3 8000 / det 12000 · reposición (stock -6 → 20)
