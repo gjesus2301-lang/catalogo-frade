@@ -159,3 +159,6 @@
 - Nuevo ingreso (7 días): CO138 (5 → 35), CO182 (215 → 329), CO198 (-8 → 37, reactiva), CO213 (-9 → 23, ya publicado hoy).
 - Visibilidad: CO198 oculto → visible.
 - PU052 subió de -26 a -6: sigue en negativo, no se publica ni se marca.
+- 2026-12-15 · CO165 · Collar Tipo Monaco 45cm · x6 16000 / x3 20000 / det 26000 · nuevo · foto nueva (revisada)
+- 2026-12-15 · CO172 · Collar con Dije de Cuatro Venezolano · x6 5500 / x3 12000 / det 15000 · nuevo · foto nueva (revisada)
+- 2026-12-15 · Reposiciones con NUEVO: CO013, CO024, CO025, CO047, CO105, CO111, CO154, CO165, AR054 · corrida 12
