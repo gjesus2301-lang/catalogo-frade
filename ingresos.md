@@ -154,3 +154,8 @@
 - Sin fila todavía (stock > 0): CO052, CO054, CO055, CO057, CO074, CO115, CO158, CO160, CO164, CO165, CO166, CO169, CO171, CO172, CO178, CO181, CO187, CO194, PU037, PU116, PU118, PU119, PU120, PU121, PU130, AR097, AR098, AR103, AR106, AR107, AN041, AN042, AN072.
 - 2026-12-14 · CO057 · Cadena Tipo Cartier Hombre 6mm 60cm · x6 7000 / x3 11000 / det 14000 · nuevo (foto CO057.PNG)
 - 2026-12-14 · CO213 · Cadena Tipo Gucci 45cm + Dijes · x6 12500 / x3 18000 / det 24000 · reactivado (stock -10 → 25, foto CO213.png)
+
+## 2026-12-15 corrida 11 (sync contra Relbase)
+- Nuevo ingreso (7 días): CO138 (5 → 35), CO182 (215 → 329), CO198 (-8 → 37, reactiva), CO213 (-9 → 23, ya publicado hoy).
+- Visibilidad: CO198 oculto → visible.
+- PU052 subió de -26 a -6: sigue en negativo, no se publica ni se marca.
