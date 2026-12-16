@@ -163,3 +163,7 @@
 - 2026-12-15 · CO172 · Collar con Dije de Cuatro Venezolano · x6 5500 / x3 12000 / det 15000 · nuevo · foto nueva (revisada)
 - 2026-12-15 · Reposiciones con NUEVO: CO013, CO024, CO025, CO047, CO105, CO111, CO154, CO165, AR054 · corrida 12
 - 2026-12-15 · PU052 · Pulsera Hilo Azul con Bolas Doradas · x6 6000 / x3 8000 / det 12000 · reposición (stock -6 → 20)
+- 2026-12-16 · CO055 · Collar Monumentos del Mundo · x6 6500 / x3 13000 / det 16000 · nuevo · foto nueva (revisada)
+- 2026-12-16 · CO169 · Collar con Cruz Circones Violetas · x6 7500 / x3 13500 / det 18000 · nuevo · foto nueva (revisada)
+- 2026-12-16 · CO110 · Collar con Corazón de Cristal Rojo (código reutilizado; antes Gema Negra) · x6 5500 / x3 12000 / det 15000 · reposición · foto nueva (revisada)
+- 2026-12-16 · Reposiciones con NUEVO: CO032, CO055, CO072, CO104, CO172 · corrida 13
