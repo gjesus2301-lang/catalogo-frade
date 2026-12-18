@@ -170,3 +170,4 @@
 - 2026-12-18 · CO032 · foto actualizada desde carpeta (misma versión revisada, ángel)
 - 2026-12-18 · Sin cambio de fila · CO223 nuevo ingreso por reposición (1→50)
 - 2026-12-18 · Salen de visibilidad (stock 0): AR109, PU083, CO226
+- 2026-12-18 · CO072 · foto actualizada desde carpeta (sol, revisada)
