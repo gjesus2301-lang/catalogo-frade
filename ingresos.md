@@ -167,3 +167,6 @@
 - 2026-12-16 · CO169 · Collar con Cruz Circones Violetas · x6 7500 / x3 13500 / det 18000 · nuevo · foto nueva (revisada)
 - 2026-12-16 · CO110 · Collar con Corazón de Cristal Rojo (código reutilizado; antes Gema Negra) · x6 5500 / x3 12000 / det 15000 · reposición · foto nueva (revisada)
 - 2026-12-16 · Reposiciones con NUEVO: CO032, CO055, CO072, CO104, CO172 · corrida 13
+- 2026-12-18 · CO032 · foto actualizada desde carpeta (misma versión revisada, ángel)
+- 2026-12-18 · Sin cambio de fila · CO223 nuevo ingreso por reposición (1→50)
+- 2026-12-18 · Salen de visibilidad (stock 0): AR109, PU083, CO226
