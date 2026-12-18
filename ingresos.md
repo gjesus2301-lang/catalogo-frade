@@ -171,3 +171,4 @@
 - 2026-12-18 · Sin cambio de fila · CO223 nuevo ingreso por reposición (1→50)
 - 2026-12-18 · Salen de visibilidad (stock 0): AR109, PU083, CO226
 - 2026-12-18 · CO072 · foto actualizada desde carpeta (sol, revisada)
+- 2026-12-18 · CO104 · Collar Dije San Miguel Arcángel en Nácar · x6 6500 / x3 13000 / det 16000 · foto actualizada desde carpeta (revisada); nombre y precios corregidos
