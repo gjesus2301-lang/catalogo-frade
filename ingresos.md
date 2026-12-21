@@ -172,3 +172,5 @@
 - 2026-12-18 · Salen de visibilidad (stock 0): AR109, PU083, CO226
 - 2026-12-18 · CO072 · foto actualizada desde carpeta (sol, revisada)
 - 2026-12-18 · CO104 · Collar Dije San Miguel Arcángel en Nácar · x6 6500 / x3 13000 / det 16000 · foto actualizada desde carpeta (revisada); nombre y precios corregidos
+- 2026-12-21 · CO220 · CADENA TEJIDO CHINO 45 CM CON CRUZ DE CIRCONES LUX · reposición (stock -41 → 42) · NUEVO ingreso
+- 2026-12-21 · AR079 · AROS · reaparece en Relbase (stock 0 → 47) · NUEVO ingreso
