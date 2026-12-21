@@ -174,3 +174,6 @@
 - 2026-12-18 · CO104 · Collar Dije San Miguel Arcángel en Nácar · x6 6500 / x3 13000 / det 16000 · foto actualizada desde carpeta (revisada); nombre y precios corregidos
 - 2026-12-21 · CO220 · CADENA TEJIDO CHINO 45 CM CON CRUZ DE CIRCONES LUX · reposición (stock -41 → 42) · NUEVO ingreso
 - 2026-12-21 · AR079 · AROS · reaparece en Relbase (stock 0 → 47) · NUEVO ingreso
+- 2026-12-21 · CO108 · Cadena Tejido Chino 45cm con Cruz Circones Azul · x6 8000 / x3 13000 / det 18000 · OCULTO hasta confirmación de Jesús (eliminado 02-dic)
+- 2026-12-21 · CO232 · Cadena Tipo Gucci 45 con Dije Cruz Circones · x6 11500 / x3 0 / det 24000
+- 2026-12-21 · CO233 · Cadena Tipo Gucci 55cm con Medalla Cruz · x6 12000 / x3 0 / det 24000
