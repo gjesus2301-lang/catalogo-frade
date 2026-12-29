@@ -182,3 +182,5 @@
 - 2026-12-21 · CO109 · Cadena Tipo Gucci 45 con Dije Cruz Circones · x6 12000 / x3 18000 / det 24000
 - 2026-12-21 · CO108 · reactivado por Jesús (stock 29 en Relbase) · Nuevo ingreso
 - 2026-12-21 · CO109 · reactivado por Jesús (stock 24 en Relbase) · Nuevo ingreso
+- 2026-12-29 · CO234 · Cadena Tipo Gucci 45cm con Saco de Dinero y Cuerno · x6 12500 / x3 18000 / det 24000
+- 2026-12-29 · CO235 · Cadena Tipo Gucci 45cm con Saco de Dinero y Cuerno · x6 12500 / x3 18000 / det 24000
